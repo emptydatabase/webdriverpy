@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "webdriverpy"
+version = "0.0.1"
+authors = [
+  { name="Stefano Negri Merlo", email="negrimerlostefano@gmail.com" },
+]
+description = "Automates web browser interactions"
+readme = "README.md"
+requires-python = ">=3.11"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "GPL-3.0-only"
+license-files = ["LICEN[CS]E*"]
+
+[project.urls]
+Homepage = "https://github.com/emptydatabase/webdriverpy"
+Issues = "https://github.com/emptydatabase/webdriverpy/issues"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
